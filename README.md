@@ -1,4 +1,4 @@
-# Loan Default Analysis
+# Loan  Analysis
 
 Exploratory analysis of 12-month loan default rates across 135,000 loans with application dates from 1 January 2022 to 31 December 2024.
 
